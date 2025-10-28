@@ -13,4 +13,6 @@ npx hardhat run scripts/deploy.js
 ```
 # ✅ Deployment completed!
  Token: 0x3230bCeEc91AE566741918c22C895300CDCe007A
+
+ 
  Staking: 0x5c0f9c5f74BD938723671bcD32bE76C2771FbE8C
